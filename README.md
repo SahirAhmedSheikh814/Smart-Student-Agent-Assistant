@@ -1,4 +1,4 @@
-# Smart Student Agent Assistant
+# 📚Smart Student Agent Assistant
 
 ## Overview
 
